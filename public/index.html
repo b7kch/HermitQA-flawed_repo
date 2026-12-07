@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CampusNotes</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header><h1>CampusNotes</h1></header>
+  <main>
+    <div class="toolbar">
+      <button id="refresh" type="button">Refresh</button>
+      <a href="/api/export?format=csv">Export CSV</a>
+      <span id="stats"></span>
+    </div>
+    <form id="note-form">
+      <label for="title">Title</label>
+      <input id="title" name="title" type="text">
+      <label for="body">Note</label>
+      <input id="body" name="body" type="text">
+      <button type="submit">Add note</button>
+    </form>
+    <p id="msg" role="status"></p>
+    <ul id="notes"></ul>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "hermitqa-mock-notes",
+  "version": "1.0.0",
+  "description": "INTENTIONALLY VULNERABLE demo app used to benchmark HermitQA. Do not deploy.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "license": "MIT",
+  "dependencies": { "express": "^4.19.2" }
+}
